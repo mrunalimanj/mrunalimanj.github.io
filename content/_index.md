@@ -2,20 +2,22 @@
 title: Mrunali Manjrekar
 # subtitle: CSB PhD student at MIT
 news: |
+  - **December 2026** — Our [ICEBERG paper](https://doi.org/10.1038/s41592-026-03376-4) on using predicted tandem mass spectra to rank candidate structures appeared in *Nature Methods*.
+  - **December 2026** — We posted [SOUR](https://arxiv.org/abs/2612.12176), our preprint on using simulated spectra to train and refine models for small-molecule structure elucidation.
   - **October 2026** — I gave an invited talk at the MIT CSB Retreat.
   - **July 2026** — Our [MassSpecGym in the Wild](https://arxiv.org/abs/2606.19624) paper received the **Best Paper Award** at the ICML 2026 GenBio Workshop!
   - **June 2026** — Runzhong and I gave invited talks and tutorials teaching students at the Metabolomics Summer School (University of Denver) on utilizing our machine learning tools for metabolomic discovery.
 research: |
   My research develops generative models for scientific inverse problems in chemical and biological design, investigating how to utilize imperfect physics-aware forward oracles to guide models toward valid and high-value molecular candidates.
 
-  - **Train- and test-time scaling with imperfect oracles:** Developing discrete generative methods (e.g. diffusion, genetic algorithms), relying on simulator guidance to perform iterative optimization, focusing synthetic data utilization on points that most resembles the target data distribution ([SOUR](/papers/sour.pdf), [FRIGID](https://arxiv.org/abs/2604.16648), [FOAM](https://arxiv.org/abs/2602.07709)).
+  - **Train- and test-time scaling with imperfect oracles:** Developing discrete generative methods (e.g. diffusion, genetic algorithms), relying on simulator guidance to perform iterative optimization, focusing synthetic data utilization on points that most resembles the target data distribution ([SOUR](https://arxiv.org/abs/2612.12176), [FRIGID](https://arxiv.org/abs/2604.16648), [FOAM](https://arxiv.org/abs/2602.07709)).
   - **Scientific evaluation and reliability:** Auditing data leakage, shortcut learning, and oracle exploitation (reward hacking) to build trustworthy benchmarks for real-world molecular discovery ([MassSpecGym in the Wild](https://arxiv.org/abs/2606.19624)).
   - **Biocatalytic design:** I am currently extending generative modeling and quantum-chemistry-informed surrogates to approach challenges in enzyme optimization and design. 
 scholar: https://scholar.google.com/citations?user=6y3-Ih4AAAAJ&hl=en
 publications: |
-  - **[SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance](/papers/sour.pdf)**  
-    **H. Liu\*, M. Manjrekar**\*, R. Wang, and C. W. Coley. (\*Equal contribution.)  
-    *Preprint forthcoming.*   
+  - **[SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance](https://arxiv.org/abs/2612.12176)**\
+    H. Liu\*, **M. Manjrekar**\*, R. Wang, and C. W. Coley. (\*Equal contribution.)\
+    *arXiv preprint*, December 2026 [[arXiv:2612.12176]](https://arxiv.org/abs/2612.12176) [[Code]](https://github.com/coleygroup/SOUR)\
     We identify inefficiencies in naive scaling with synthetic data, which greatly influences the performance of inverse models where  inductive biases are harder to induce. We then introduce SOUR, a framework for selecting query-informed synthetic data to train model components in need of synthetic data, then calibrate the remaining components to correct for their error. In MS/MS elucidation, we reach _de novo_ accuracy (27.4% Top-1 on NPLIB1, 18.0% on MassSpecGym) on a new accuracy–cost Pareto front.
 
   - **[MassSpecGym in the Wild: Uncovering and Correcting Evaluation Pitfalls in AI-Driven Molecule Discovery](https://arxiv.org/abs/2606.19624)**  
@@ -33,10 +35,10 @@ publications: |
     *ICML 2026* [[arXiv]](https://arxiv.org/abs/2604.16648) [[Code]](https://github.com/coleygroup/FRIGID)  
     Scales discrete diffusion across hundreds of millions of unlabeled molecules and uses forward-model-guided remasking to achieve log-linear accuracy gains with inference-time compute.
 
-  - **[Neural spectral prediction for structure elucidation with tandem mass spectrometry](https://doi.org/10.1101/2025.05.28.656653)**  
-    R. Wang*, **M. Manjrekar**, ... C. W. Coley.   
-    *Nature Methods*, accepted [[Preprint]](https://doi.org/10.1101/2025.05.28.656653) [[Code]](https://github.com/coleygroup/ms-pred)  
-    We develop ICEBERG, a chemically interpretable geometric deep learning spectral simulator reaching 40% Top-1 and 92% Top-10 retrieval on a holdout of the largest reference library; we demonstrate its utility in elucidating features of interest across several clinical and biochemical studies. 
+  - **[Neural spectral prediction for structure annotation with tandem mass spectrometry](https://doi.org/10.1038/s41592-026-03376-4)**\
+    R. Wang, **M. Manjrekar**, B. Mahjour, …, C. W. Coley.\
+    *Nature Methods*, December 2026 [[Preprint]](https://doi.org/10.1101/2025.05.28.656653) [[Code]](https://github.com/coleygroup/ms-pred)\
+    ICEBERG predicts how small molecules fragment and ranks candidate structures by comparing predicted and experimental spectra. On the NIST’20 [M+H]⁺ subset, it ranked the correct structure first in 40% of cases and in the top ten in 92%.
 
   - **[DiffMS: Diffusion Generation of Molecules Conditioned on Mass Spectra](https://arxiv.org/abs/2502.09571)**  
     M. Bohde*, **M. Manjrekar**, R. Wang, S. Ji, and C. W. Coley.  
